@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="goldBrushed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E092"/>
+      <stop offset="50%" stop-color="#E5B84B"/>
+      <stop offset="100%" stop-color="#9E7219"/>
+    </linearGradient>
+    <linearGradient id="slateCore" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2128"/>
+      <stop offset="100%" stop-color="#0D0E12"/>
+    </linearGradient>
+    <linearGradient id="playheadCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67B7FF"/>
+      <stop offset="100%" stop-color="#2680EB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Obsidian Squircle Housing -->
+  <rect x="10" y="10" width="236" height="236" rx="50" fill="url(#slateCore)" stroke="url(#goldBrushed)" stroke-width="5.5"/>
+  <rect x="19" y="19" width="218" height="218" rx="42" fill="none" stroke="#E5B84B" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- Subtle Timeline Track Bars Behind Emblem -->
+  <rect x="34" y="96" width="52" height="14" rx="4" fill="#5E78A8" fill-opacity="0.55"/>
+  <rect x="170" y="96" width="52" height="14" rx="4" fill="#299E83" fill-opacity="0.55"/>
+  <rect x="28" y="118" width="44" height="14" rx="4" fill="#A97BB5" fill-opacity="0.5"/>
+  <rect x="184" y="118" width="44" height="14" rx="4" fill="#D98B3A" fill-opacity="0.5"/>
+
+  <!-- Geometric T5 Inverted Triangle Crest -->
+  <polygon points="44,62 212,62 128,218" fill="#13151B" stroke="url(#goldBrushed)" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Premiere Playhead Beam Behind Samurai -->
+  <line x1="128" y1="26" x2="128" y2="230" stroke="url(#playheadCyan)" stroke-width="3.5" stroke-opacity="0.55"/>
+  <polygon points="118,22 138,22 138,31 128,40 118,31" fill="url(#playheadCyan)"/>
+
+  <!-- Samurai Kabuto Neck Guards -->
+  <polygon points="70,116 52,148 80,155 88,122" fill="#181A20" stroke="url(#goldBrushed)" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="186,116 204,148 176,155 168,122" fill="#181A20" stroke="url(#goldBrushed)" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Kabuto Dome -->
+  <path d="M75,120 C75,85 98,66 128,66 C158,66 181,85 181,120 Z" fill="#15171D" stroke="url(#goldBrushed)" stroke-width="4.2" stroke-linejoin="round"/>
+
+  <!-- Crescent Kuwagata Horns + REC Ruby -->
+  <path d="M128,78 C99,74 74,51 64,29 C80,41 103,56 128,60 C153,56 176,41 192,29 C182,51 157,74 128,78 Z" fill="url(#goldBrushed)"/>
+  <circle cx="128" cy="58" r="8" fill="#E53935" stroke="#0D0E12" stroke-width="2.5"/>
+
+  <!-- Tactical Visor -->
+  <rect x="81" y="114" width="94" height="29" rx="10" fill="#0B0C0E" stroke="url(#goldBrushed)" stroke-width="3.5"/>
+  <polygon points="93,125 117,128 115,134 91,131" fill="#F7E092"/>
+  <polygon points="163,125 139,128 141,134 165,131" fill="#F7E092"/>
+
+  <!-- Menpo Mask -->
+  <polygon points="93,145 128,159 163,145 152,168 128,177 104,168" fill="#1B1D24" stroke="url(#goldBrushed)" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- T5 Badge Plate -->
+  <rect x="90" y="180" width="76" height="32" rx="8" fill="url(#goldBrushed)" stroke="#0D0E12" stroke-width="3.5"/>
+  <path d="M102,188 H124 V193 H116 V205 H110 V193 H102 Z" fill="#0D0E12"/>
+  <path d="M130,188 H153 V193 H136 V195 H147 C151.5,195 154,197.5 154,200.5 C154,203.5 151.5,205.5 146.5,205.5 H130 V201 H145.5 C147,201 148,200.4 148,199.5 C148,198.6 147,198 145.5,198 H130 Z" fill="#0D0E12"/>
+</svg>
